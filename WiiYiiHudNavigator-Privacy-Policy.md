@@ -1,0 +1,1 @@
+WiiYiiHudNavigator is a free app to be used with WiiYii HUD devices with Bluetooth feature enabled. This app does not store personal information. We do not collect any data from you.
